@@ -108,12 +108,10 @@ Wants=network-online.target
 [Service]
 Type=simple
 User=ubuntu
-WorkingDirectory=/home/ubuntu/unified-kb
-EnvironmentFile=/home/ubuntu/unified-kb/.env
-Environment=MCP_TRANSPORT=streamable-http
-Environment=MCP_HOST=127.0.0.1
-Environment=MCP_PORT=8765
-ExecStart=/home/ubuntu/unified-kb/.venv/bin/python -m src.mcp_server
+WorkingDirectory=/opt/unified-kb
+EnvironmentFile=/opt/unified-kb/.env
+Environment=UNIFIED_KB_ENV_FILE=/opt/unified-kb/.env
+ExecStart=/opt/unified-kb/.venv/bin/python -m src.mcp_server --transport streamable-http --host 127.0.0.1 --port 8765
 Restart=always
 RestartSec=5
 MemoryMax=512M
@@ -158,3 +156,20 @@ hermes mcp add unified_kb http://127.0.0.1:8765/mcp
 | 修改搜尋排序 / FTS5 分詞 / 縮圖品質 | 是（1 秒） | **否** | **否** |
 | 新增或刪除 MCP 工具名稱（如新增 `get_images`） | 是（1 秒） | 否（重連即取得） | **是**（舊對話會沿用舊工具表） |
 | 修改 `SOUL.md` 或預設 LLM 模型 | 否 | 視項目而定 | **是** |
+
+---
+
+## 6. 實戰落地與踩坑筆記（Production Notes）
+
+以下為實際在 ARM64 Ubuntu 24.04 VPS 上完成 `stdio` → `Streamable HTTP` 切換後的驗證紀錄（已去除所有環境敏感資訊）：
+
+1. **systemd `EnvironmentFile=` 覆寫順序陷阱**
+   - 原本在 unit 檔同時寫了 `EnvironmentFile=.env`（內含開發預設值 `MCP_TRANSPORT=stdio`）與 `Environment=MCP_TRANSPORT=streamable-http`。實測發現 systemd 會讓 `EnvironmentFile=` 覆寫 `Environment=`，導致行程以 `stdio` 啟動並在背景遭遇 EOF 後瞬間正常退出（`Deactivated successfully`）。
+   - **解法**：在 `src/mcp_server.py` 加上明確的 CLI 參數（`--transport streamable-http --host 127.0.0.1 --port 8765`），讓啟動參數的優先權永遠高於 `.env`。
+2. **安全邊界實測驗證清單**
+   - `ss -tlnp` 確認僅監聽 `127.0.0.1:8765`（零公網曝險）。
+   - `GET /healthz` 回傳 `HTTP 200 {"status":"ok"}`。
+   - 未帶憑證的 `POST /mcp` 回傳 `HTTP 401 Unauthorized`。
+   - 同機 Agent 帶入環境變數展開的 `Authorization: Bearer ${TOKEN}` 後，2 秒內完成握手並穩定列出全部 4 個工具（`unified_search`、`get_document`、`kb_stats`、`get_images`）。
+3. **維運體感改善**
+   - 解耦後修改檢索程式只需 `systemctl restart unified-kb-mcp`（約 1～2 秒），不再需要等待 Telegram Gateway 長達 40 秒的優雅重啟與重連。
