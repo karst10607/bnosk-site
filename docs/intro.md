@@ -24,7 +24,9 @@ flowchart LR
 
 - **[實戰案例：單台 ARM VPS 打造 24H 多模態知識庫（SQLite-vec + Joplin + Hermes）](/docs/case-studies/vps-sqlite-vec-hermes)**
   - 完整記錄從架構取捨、資料庫直連省下 17 GB 空間、中文 FTS5 2-gram 分詞、50 倍批次嵌入，到 Telegram 權限硬化與原圖回傳的實作細節。
+- **[設計規格：MCP Streamable HTTP 解耦與加密遠端連線](/docs/case-studies/mcp-streamable-http-design)**
+  - 包含 `stdio` → `Streamable HTTP` 演進架構圖、Bearer Token 安全驗證時序圖、Tailscale / Caddy 雙拓撲對比與 `systemd` 設定範本。
 - **[部署指南：GitHub Actions CI 與 Cloudflare Pages 上線步驟](/docs/guides/deploy-cloudflare-ci)**
   - 本站從本地推上 GitHub、自動檢查斷鏈到自訂網域切換的操作手冊。
 - **[技術筆記：MCP 傳輸架構 — stdio vs Streamable HTTP](/blog/mcp-stdio-vs-streamable-http)**
-  - 比較常駐 AI Gateway 與獨立 MCP Server 的解耦設計、安全連線與熱更新邊界。
+  - 部落格視角整理常駐 AI Gateway 與獨立 MCP Server 的維運心得與熱更新邊界。

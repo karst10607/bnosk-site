@@ -112,13 +112,19 @@ export default function Home(): ReactNode {
                   className="button button--primary"
                   to="/docs/case-studies/vps-sqlite-vec-hermes"
                 >
-                  閱讀完整架構文件
+                  閱讀 VPS 完整架構
                 </Link>
                 <Link
                   className="button button--secondary"
+                  to="/docs/case-studies/mcp-streamable-http-design"
+                >
+                  Streamable HTTP 設計規格
+                </Link>
+                <Link
+                  className="button button--outline button--primary"
                   to="/blog/mcp-stdio-vs-streamable-http"
                 >
-                  閱讀部落格：MCP stdio vs Streamable HTTP
+                  技術筆記文章
                 </Link>
               </div>
             </div>
