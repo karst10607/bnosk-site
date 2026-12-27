@@ -1,0 +1,124 @@
+import {themes as prismThemes} from 'prism-react-renderer';
+import type {Config} from '@docusaurus/types';
+import type * as Preset from '@docusaurus/preset-classic';
+
+const config: Config = {
+  title: 'BnosK Studio & Docs',
+  tagline: 'Docs as Code · Technical Writing · Self-Hosted AI & Knowledge Systems',
+  favicon: 'img/favicon.ico',
+
+  future: {
+    v4: true,
+  },
+
+  // Start on a preview or subdomain (e.g. docs.bnosk.co); switch to https://www.bnosk.co when ready.
+  url: 'https://docs.bnosk.co',
+  baseUrl: '/',
+
+  onBrokenLinks: 'throw',
+
+  markdown: {
+    mermaid: true,
+    hooks: {
+      onBrokenMarkdownLinks: 'throw',
+    },
+  },
+
+  themes: ['@docusaurus/theme-mermaid'],
+
+  i18n: {
+    defaultLocale: 'zh-Hant',
+    locales: ['zh-Hant'],
+  },
+
+  headTags: [
+    {
+      tagName: 'meta',
+      attributes: {
+        name: 'color-scheme',
+        content: 'light dark',
+      },
+    },
+  ],
+
+  presets: [
+    [
+      'classic',
+      {
+        docs: {
+          sidebarPath: './sidebars.ts',
+        },
+        blog: {
+          showReadingTime: true,
+          feedOptions: {
+            type: ['rss', 'atom'],
+            xslt: true,
+          },
+          onInlineTags: 'warn',
+          onInlineAuthors: 'warn',
+          onUntruncatedBlogPosts: 'warn',
+        },
+        theme: {
+          customCss: './src/css/custom.css',
+        },
+      } satisfies Preset.Options,
+    ],
+  ],
+
+  themeConfig: {
+    colorMode: {
+      respectPrefersColorScheme: true,
+    },
+    mermaid: {
+      theme: {light: 'neutral', dark: 'dark'},
+    },
+    navbar: {
+      title: 'BnosK',
+      items: [
+        {
+          type: 'docSidebar',
+          sidebarId: 'tutorialSidebar',
+          position: 'left',
+          label: '架構與作品集',
+        },
+        {to: '/blog', label: '技術筆記', position: 'left'},
+        {to: '/resume', label: '履歷與接案', position: 'left'},
+        {
+          href: 'https://github.com/karst10607/bnosk-site',
+          label: 'GitHub',
+          position: 'right',
+        },
+      ],
+    },
+    footer: {
+      style: 'dark',
+      links: [
+        {
+          title: '文件與作品',
+          items: [
+            {label: '系統架構總覽', to: '/docs/intro'},
+            {
+              label: 'VPS 多模態知識庫實戰',
+              to: '/docs/case-studies/vps-sqlite-vec-hermes',
+            },
+          ],
+        },
+        {
+          title: '文章與履歷',
+          items: [
+            {label: '技術筆記', to: '/blog'},
+            {label: '履歷與接案服務', to: '/resume'},
+          ],
+        },
+      ],
+      copyright: `Copyright © ${new Date().getFullYear()} BnosK Studio. Built with Docusaurus & Docs as Code.`,
+    },
+    prism: {
+      theme: prismThemes.github,
+      darkTheme: prismThemes.dracula,
+      additionalLanguages: ['bash', 'python', 'yaml', 'sql', 'docker', 'json'],
+    },
+  } satisfies Preset.ThemeConfig,
+};
+
+export default config;

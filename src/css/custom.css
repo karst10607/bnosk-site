@@ -1,0 +1,59 @@
+/**
+ * Global design tokens & typography overrides for BnosK Studio & Docs.
+ */
+
+:root {
+  color-scheme: light dark;
+
+  --ifm-color-primary: #1d4ed8;
+  --ifm-color-primary-dark: #1e40af;
+  --ifm-color-primary-darker: #1e3a8a;
+  --ifm-color-primary-darkest: #172554;
+  --ifm-color-primary-light: #2563eb;
+  --ifm-color-primary-lighter: #3b82f6;
+  --ifm-color-primary-lightest: #60a5fa;
+
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', 'Noto Sans TC', 'PingFang TC',
+    'Hiragino Sans', sans-serif;
+  --ifm-code-font-size: 92%;
+  --ifm-line-height-base: 1.7;
+
+  --surface-card: #f8fafc;
+  --surface-border: #e2e8f0;
+  --text-muted: #475569;
+  --docusaurus-highlighted-code-line-bg: rgba(29, 78, 216, 0.08);
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  --ifm-background-color: #ffffff;
+  --ifm-background-surface-color: #f8fafc;
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --ifm-color-primary: #93c5fd;
+  --ifm-color-primary-dark: #60a5fa;
+  --ifm-color-primary-darker: #3b82f6;
+  --ifm-color-primary-darkest: #2563eb;
+  --ifm-color-primary-light: #bfdbfe;
+  --ifm-color-primary-lighter: #dbeafe;
+  --ifm-color-primary-lightest: #eff6ff;
+
+  --surface-card: #1e293b;
+  --surface-border: #334155;
+  --text-muted: #94a3b8;
+  --docusaurus-highlighted-code-line-bg: rgba(96, 165, 250, 0.16);
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+article p,
+article li {
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
