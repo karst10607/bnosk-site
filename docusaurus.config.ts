@@ -11,9 +11,12 @@ const config: Config = {
     v4: true,
   },
 
-  // Start on a preview or subdomain (e.g. docs.bnosk.co); switch to https://www.bnosk.co when ready.
-  url: 'https://docs.bnosk.co',
-  baseUrl: '/',
+  // Deployed to GitHub Pages first; change to https://docs.bnosk.co & baseUrl '/' when binding custom domain.
+  url: 'https://karst10607.github.io',
+  baseUrl: '/bnosk-site/',
+  organizationName: 'karst10607',
+  projectName: 'bnosk-site',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
