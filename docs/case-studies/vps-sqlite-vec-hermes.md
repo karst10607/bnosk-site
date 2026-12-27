@@ -94,7 +94,7 @@ flowchart TB
 ### 設計 5：透過 MCP `ImageContent` 在 Telegram 直接看原圖
 行動端 Telegram 內建瀏覽器對 `joplin://` 自訂協定跳轉經常漏接參數。我們在 MCP Server 新增 `get_images(resource_ids)` 工具（單次上限 4 張防洗版），直接回傳標準 MCP `ImageContent`：
 1. Hermes 自動將圖片寫入快取並交給多模態模型視覺確認內容。
-2. 回覆時透過 `MEDIA:<path>` 由 Telegram 原生發送清晰原圖至聊天室，並同時提供 `https://notes.bnosk.co/open/<id>` 中轉連結與原始剪藏網址（`source_url`）。
+2. 回覆時透過 `MEDIA:<path>` 由 Telegram 原生發送清晰原圖至聊天室，並同時提供 `https://notes.example.com/open/<id>` 中轉連結與原始剪藏網址（`source_url`）。
 
 ### 設計 6：單次嵌入 + 物理切片分權（未來多等級 Bot 擴充）
 針對未來若需開放家人或合作夥伴使用的共用 Bot，與其只靠 Prompt 限制隱私，利用 SQLite 單檔特性可直接做**物理分庫切片**：
