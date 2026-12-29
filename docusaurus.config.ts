@@ -87,7 +87,12 @@ const config: Config = {
         {to: '/blog', label: '技術筆記', position: 'left'},
         {to: '/resume', label: '履歷與接案', position: 'left'},
         {
-          href: 'https://github.com/karst10607/bnosk-site',
+          href: 'https://www.linkedin.com/in/h-wu-tw/',
+          label: 'LinkedIn',
+          position: 'right',
+        },
+        {
+          href: 'https://github.com/karst10607',
           label: 'GitHub',
           position: 'right',
         },
@@ -111,6 +116,13 @@ const config: Config = {
           items: [
             {label: '技術筆記', to: '/blog'},
             {label: '履歷與接案服務', to: '/resume'},
+          ],
+        },
+        {
+          title: '聯絡與社群',
+          items: [
+            {label: 'LinkedIn', href: 'https://www.linkedin.com/in/h-wu-tw/'},
+            {label: 'GitHub', href: 'https://github.com/karst10607'},
           ],
         },
       ],

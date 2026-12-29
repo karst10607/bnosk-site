@@ -1,51 +1,108 @@
 ---
-title: 履歷與接案服務
-description: 個人背景、核心技能、代表作品與合作方式
+title: Howard Wu — 履歷與接案服務
+description: Technical Writer & Documentation Strategist（Mercari / Funpodium / Capgemini / Genie Networks）— Docs as Code、API 文件、知識遷移與自架 AI 工作流
 ---
 
-# 履歷與接案服務（範本，可直接以 Markdown 編輯）
+# Howard Wu
 
-> 本頁為純 Markdown 檔案（`src/pages/resume.md`），日後更新經歷或作品只需直接編輯文字並 `git push` 即可自動部署上線。
+**Technical Writer & Documentation Strategist**  
+📍 Fukuoka, Japan（台日遠端協作） · 🔗 [LinkedIn](https://www.linkedin.com/in/h-wu-tw/) · 💻 [GitHub](https://github.com/karst10607)
 
-## 關於我
+跨台灣與日本近十年技術文件與知識管理實務經驗，專注於將龐雜的傳統系統、微服務 API 與團隊工作流轉化為**可版本控管、可檢索、可由 AI 協作的現代文件體系**：
 
-跨台灣與日本工作經驗的技術文件 / 產品與系統流程工程實踐者，專注於：
-
-- **Docs as Code 導入與技術文件架構**（Docusaurus、Markdown/MDX、Mermaid、CI/CD 品質檢查）
-- **企業與個人知識庫 / 專案系統整合**（Jira / Plane 遷移、知識檢索架構、自動化工作流）
-- **AI Agent 與多模態檢索落地**（MCP Server 開發、SQLite-vec 混合檢索、安全分權與低成本自架部署）
+- **Docs as Code & 文件治理**：Docusaurus、Markdown/MDX、Mermaid、CI/CD 斷鏈檢查、文件生命週期與模板規範
+- **大型知識庫遷移與 API 文件**：400+ 頁傳統手冊現代化、核心銀行規格拆解、40+ 微服務 OpenAPI / Swagger 文件化
+- **AI Agent 與自架知識工作流**：MCP Server 開發、SQLite-vec 多模態檢索、Notion AI / Skills 成本優化與自動化工具
 
 ---
 
-## 核心技術棧
+## 工作經歷（Work Experience）
+
+### Mercari, Inc. — Technical Writer / Knowledge Management
+*Aug 2023 – Present · Tokyo, Japan（Remote）*
+
+- **AI 文件治理與 Token 成本優化**：針對定期產出的文件治理報表（設計文件模板基線比對、文件生命週期追蹤、內部模板採用率等高耗時／高 Token 盤點作業），拆解並重構為模組化 Skills，成功將重複性分析工作分流至 Notion AI，大幅降低人工與 Token 成本。
+- **知識基礎設施現代化**：自主開發工具鏈（Chrome Extension 與本地同步橋接器），串接 AI 編輯器、Notion 文件庫與 GitHub，讓標準化 Markdown 模板可跨 Issue Tracker 與各類知識管理系統無縫流轉。
+
+### Funpodium — Technical Writer / Backend Team
+*Jan 2020 – Jun 2022 · Taipei, Taiwan*
+
+*代表成果：建立高流量微服務架構的標準化 API 文件體系。*
+
+- **微服務 API 文件策展**：維護超過 **40+ 個微服務**的 RESTful API 文件，將原始 Swagger / OpenAPI 規格轉譯為工程師與非技術利害關係人皆可快速上手的 Confluence 指南。
+- **技術視覺化**：將複雜後端程式碼邏輯轉化為清晰的系統流程圖與架構圖（Draw.io），有效縮短新進開發人員的 Onboarding 時間。
+- **敏捷非同步協作**：以 Jira 票據化流程管理文件需求與審查，確保開發迭代與文件更新保持同步。
+
+### Capgemini — Technical Writer / Core Banking Migration Project
+*Aug 2018 – Jul 2019 · Taipei, Taiwan（跨新加坡與印度遠端協作）*
+
+*代表成果：彌合傳統核心銀行系統與現代開發團隊之間的文件落差。*
+
+- **跨國大型規格轉譯**：與台北、新加坡及印度遠端團隊協作，系統性解析並轉譯超過 **17 冊**複雜傳統銀行功能規格書，重構為現代開發團隊可直接執行的需求文件。
+
+### Genie Networks — Technical Writer / DDoS Detection Software Manual
+*Apr 2016 – 2018 · Taipei, Taiwan*
+
+*代表成果：將跨國電信級 DDoS 偵測產品（部署於日本 KDDI、歐洲與中國三大電信商）的十年傳統手冊全面現代化。*
+
+- **400 頁傳統手冊遷移**：主導將累積十年、達 **400 頁的 Word GUI/CLI 手冊**重構並遷移至 Confluence，同時支援離線 HTML 與 PDF 交付。
+- **跨職能技術訪談與複核**：透過訂閱內部 Issue 系統主動追蹤變更，與工程師、QA 與業務訪談重建實務技術細節，並與首席工程師驗證定稿。
+
+---
+
+## 核心技術棧（Skills）
 
 | 領域 | 工具與實戰經驗 |
 | :--- | :--- |
-| **Docs as Code** | Docusaurus, Markdown/MDX, Mermaid, GitHub Actions, Cloudflare Pages |
-| **AI & Retrieval** | Model Context Protocol (MCP), SQLite-vec, SQLite FTS5 (CJK 2-gram), Gemini API, Hermes Agent |
-| **Infra & Self-Hosting** | Ubuntu ARM VPS, Docker Compose, Caddy (Auto HTTPS), PostgreSQL, systemd, Cron |
-| **Workflow & Collaboration** | Plane, Jira, Joplin Server, Git, Python |
+| **Documentation & Docs as Code** | RESTful API (OpenAPI / Swagger), Docusaurus, Markdown/MDX, Mermaid, Draw.io, Confluence, Notion, GitHub Actions |
+| **AI & Retrieval Systems** | Model Context Protocol (MCP), SQLite-vec, SQLite FTS5 (CJK 2-gram), Gemini API, Notion AI Skills, Hermes Agent |
+| **Engineering & Automation** | Python, TypeScript / JavaScript, Chrome Extension, Git/GitHub, Docker Compose, Caddy, Ubuntu ARM VPS |
+| **Collaboration & Workflow** | Agile / Scrum, Jira, Plane, Joplin Server, Async Ticket-based Documentation |
 
 ---
 
-## 代表作品與實戰案例
+## 精選架構案例與開源作品（Portfolio & Public Repos）
 
+### 深度架構文件（站內案例）
 1. **[Oracle ARM VPS 多模態知識庫與 24H AI 助理系統](/docs/case-studies/vps-sqlite-vec-hermes)**
-   - 獨立設計與部署 3072 維多模態向量檢索庫（4,700+ 筆記、~20,000 張圖片與 PDF），結合自架 Joplin Server Postgres 唯讀直連與 MCP 工具鏈。
-2. **[MCP 傳輸架構筆記：stdio 與 Streamable HTTP 解耦實務](/blog/mcp-stdio-vs-streamable-http)**
-   - 探討常駐 Agent Gateway 與本機/遠端 MCP Server 解耦、安全性（Tailscale / Bearer Token）與熱更新設計。
+   - 以單台免費層級 ARM VPS 建置 3072 維多模態向量檢索（4,700+ 筆記、~20,000 張圖片與 PDF），透過 Postgres 唯讀直連省下 17 GB 磁碟並整合 Telegram AI 助理。
+2. **[MCP Streamable HTTP 解耦設計規格](/docs/case-studies/mcp-streamable-http-design)** ／ **[傳輸架構實戰筆記](/blog/mcp-stdio-vs-streamable-http)**
+   - 將常駐 Agent Gateway 與本機／遠端 MCP Server 解耦，搭配 systemd、Bearer Token 與熱更新架構。
+
+### 開源工具與代表專案（GitHub）
+- **[honoka-publish](https://github.com/karst10607/honoka-publish)**（JavaScript）— 本地 Markdown 發布與同步至 Notion，內建 MCP Server 與自動化 URL 擷取管線。
+- **[bnosk-site](https://github.com/karst10607/bnosk-site)**（TypeScript）— 本站本身：以 Docusaurus v3 + Mermaid + GitHub Actions 建構的 Docs as Code 示範站。
+- **[enex-to-obsidian](https://github.com/karst10607/enex-to-obsidian)**（Python）& **[md-convertor](https://github.com/karst10607/md-convertor)** — 知識庫格式遷移工具鏈（Evernote `.enex` 與 Confluence HTML 批次轉換為 Markdown）。
+- **[tengu-transcriber](https://github.com/karst10607/tengu-transcriber)**（Python / Electron）— 結合 OpenAI Whisper 的桌面端影音轉逐字稿工具。
+
+### 語言科技與獨立 Side Projects
+- **[kagi](https://github.com/karst10607/kagi)**（Kotlin）& **[SyntaxEd](https://github.com/karst10607/SyntaxEd)**（HTML）— 日語 N5–N3 語法觸覺學習 App，以及量化自然語言語法處理速度的互動實驗工具。
+- **[reien](https://github.com/karst10607/reien)**（HTML）— 為摯愛寵物打造的線上紀念公園。
 
 ---
 
-## 可接案 / 合作項目
+## 學歷與語言能力（Education & Languages）
 
-- 技術文件站建置與 Docs as Code 流程導入（Docusaurus + CI/CD 斷鏈檢查）
-- 團隊知識庫 / 專案管理工具遷移與自動化整合（Jira → Plane、文件結構化）
-- 輕量自架 AI 檢索系統與 MCP 工具客製化開發
+* **國立政治大學（NCCU）** — 英語教學碩士班（TESOL, MA Coursework Completed）· *2013 – 2016*
+* **國立中正大學（CCU）** — 外國語文學系學士（BA in Foreign Languages and Literature）· *2007 – 2011*
+* **語言能力**：
+  * **中文（繁體）**：母語
+  * **英文**：專業工作流利（主要工作語言）
+  * **日文**：日常溝通流暢（2026 取得 JLPT N4，旅居日本獨立處理生活與行政事務）
+
+---
+
+## 可接案與合作項目
+
+- 技術文件站建置與 Docs as Code 流程導入（Docusaurus / Mermaid / CI 斷鏈檢查）
+- 企業知識庫與傳統文件現代化遷移（Word / Confluence / Evernote → Markdown / Notion / Plane）
+- API 文件規範設計與架構視覺化
+- 輕量自架 AI 知識檢索與 MCP 工具客製化整合
 
 ---
 
 ## 聯絡方式
 
-- **Email**：*(請填入你希望對外公開的聯絡信箱)*
-- **GitHub / LinkedIn**：*(請填入你的個人連結)*
+- **LinkedIn**：[linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/)（現階段最推薦，歡迎直接傳訊）
+- **GitHub**：[github.com/karst10607](https://github.com/karst10607)
+- **Email / 聯絡表單**：專屬對外聯絡信箱別名與站內聯絡表單建置中，請先透過 LinkedIn 聯繫。
