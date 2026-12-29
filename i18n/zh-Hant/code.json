@@ -1,0 +1,65 @@
+{
+  "home.meta.description": {
+    "message": "Howard Wu (BnosK) — 個人履歷、接案作品集與 Docs as Code 技術文件站"
+  },
+  "home.hero.badge": {
+    "message": "Docs as Code · 作品集與技術筆記"
+  },
+  "home.hero.title.line1": {
+    "message": "把複雜系統寫成清晰文件，"
+  },
+  "home.hero.title.line2": {
+    "message": "把日常工作流建成可複用架構。"
+  },
+  "home.hero.lead": {
+    "message": "這裡整理了 Howard Wu 的技術文件實戰、自架 AI 知識庫架構案例、專案管理流程改造，以及個人履歷與接案合作資訊。本站本身即以 Docusaurus + Mermaid + GitHub Actions CI 打造。"
+  },
+  "home.hero.cta.docs": {
+    "message": "瀏覽架構與作品集"
+  },
+  "home.hero.cta.blog": {
+    "message": "閱讀技術筆記"
+  },
+  "home.hero.cta.resume": {
+    "message": "履歷與合作方式"
+  },
+  "home.pillars.heading": {
+    "message": "核心能力與專長領域"
+  },
+  "home.pillar.docs.title": {
+    "message": "Docs as Code & 技術文件架構"
+  },
+  "home.pillar.docs.description": {
+    "message": "以 Git、Markdown/MDX、Mermaid 架構圖與 CI/CD 斷鏈檢查建構可版本控管的技術文件與知識體系，涵蓋英文、日文與繁體中文跨語系溝通。"
+  },
+  "home.pillar.ai.title": {
+    "message": "自架 AI 與多模態知識系統"
+  },
+  "home.pillar.ai.description": {
+    "message": "設計低成本、高隱私的自架多模態檢索與個人／團隊 AI 助理（SQLite-vec、FTS5 中文分詞、MCP Server、24H Telegram Gateway）。"
+  },
+  "home.pillar.workflow.title": {
+    "message": "工作流與專案基礎設施"
+  },
+  "home.pillar.workflow.description": {
+    "message": "整合專案追蹤（Plane / Jira）、跨裝置知識庫（Joplin / Notion）與自動化流程，讓文件、任務與 AI 代理形成可持續推進的閉環。"
+  },
+  "home.spotlight.heading": {
+    "message": "精選實戰案例"
+  },
+  "home.spotlight.title": {
+    "message": "單台 ARM VPS 打造 24H 多模態個人知識庫：SQLite-vec + Joplin Postgres 直連 + Hermes Agent"
+  },
+  "home.spotlight.body": {
+    "message": "從痛點分析到真實落地：如何用 3072 維多模態向量 + 中英日 2-gram FTS5 索引 4,700+ 篇筆記與近 20,000 張圖片，省下 17 GB 磁碟重複儲存，並透過 MCP 讓 Telegram 助理直接檢索筆記與回傳原圖。"
+  },
+  "home.spotlight.cta.vps": {
+    "message": "閱讀 VPS 完整架構"
+  },
+  "home.spotlight.cta.mcp": {
+    "message": "Streamable HTTP 設計規格"
+  },
+  "home.spotlight.cta.blog": {
+    "message": "技術筆記文章"
+  }
+}

@@ -30,8 +30,22 @@ const config: Config = {
   themes: ['@docusaurus/theme-mermaid'],
 
   i18n: {
-    defaultLocale: 'zh-Hant',
-    locales: ['zh-Hant'],
+    defaultLocale: 'en',
+    locales: ['en', 'ja', 'zh-Hant'],
+    localeConfigs: {
+      en: {
+        label: 'English',
+        htmlLang: 'en-US',
+      },
+      ja: {
+        label: '日本語',
+        htmlLang: 'ja-JP',
+      },
+      'zh-Hant': {
+        label: '繁體中文',
+        htmlLang: 'zh-Hant-TW',
+      },
+    },
   },
 
   headTags: [
@@ -82,10 +96,14 @@ const config: Config = {
           type: 'docSidebar',
           sidebarId: 'tutorialSidebar',
           position: 'left',
-          label: '架構與作品集',
+          label: 'Architecture & Portfolio',
         },
-        {to: '/blog', label: '技術筆記', position: 'left'},
-        {to: '/resume', label: '履歷與接案', position: 'left'},
+        {to: '/blog', label: 'Tech Notes', position: 'left'},
+        {to: '/resume', label: 'Resume & Services', position: 'left'},
+        {
+          type: 'localeDropdown',
+          position: 'right',
+        },
         {
           href: 'https://www.linkedin.com/in/h-wu-tw/',
           label: 'LinkedIn',
@@ -102,24 +120,28 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: '文件與作品',
+          title: 'Docs & Case Studies',
           items: [
-            {label: '系統架構總覽', to: '/docs/intro'},
+            {label: 'Architecture Overview', to: '/docs/intro'},
             {
-              label: 'VPS 多模態知識庫實戰',
+              label: 'ARM VPS Multimodal KB',
               to: '/docs/case-studies/vps-sqlite-vec-hermes',
+            },
+            {
+              label: 'MCP Streamable HTTP Spec',
+              to: '/docs/case-studies/mcp-streamable-http-design',
             },
           ],
         },
         {
-          title: '文章與履歷',
+          title: 'Notes & Resume',
           items: [
-            {label: '技術筆記', to: '/blog'},
-            {label: '履歷與接案服務', to: '/resume'},
+            {label: 'Tech Notes', to: '/blog'},
+            {label: 'Resume & Consulting', to: '/resume'},
           ],
         },
         {
-          title: '聯絡與社群',
+          title: 'Connect',
           items: [
             {label: 'LinkedIn', href: 'https://www.linkedin.com/in/h-wu-tw/'},
             {label: 'GitHub', href: 'https://github.com/karst10607'},

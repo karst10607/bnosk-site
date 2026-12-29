@@ -1,0 +1,35 @@
+{
+  "link.title.Docs & Case Studies": {
+    "message": "ドキュメント・事例"
+  },
+  "link.title.Notes & Resume": {
+    "message": "記事・職務経歴"
+  },
+  "link.title.Connect": {
+    "message": "リンク・連絡先"
+  },
+  "link.item.label.Architecture Overview": {
+    "message": "アーキテクチャ概要"
+  },
+  "link.item.label.ARM VPS Multimodal KB": {
+    "message": "ARM VPS マルチモーダル知識ベース"
+  },
+  "link.item.label.MCP Streamable HTTP Spec": {
+    "message": "MCP Streamable HTTP 仕様"
+  },
+  "link.item.label.Tech Notes": {
+    "message": "技術ノート"
+  },
+  "link.item.label.Resume & Consulting": {
+    "message": "職務経歴・ご相談"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 BnosK Studio. Built with Docusaurus & Docs as Code."
+  }
+}

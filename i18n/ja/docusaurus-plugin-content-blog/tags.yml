@@ -1,0 +1,14 @@
+mcp:
+  label: MCP
+  permalink: /mcp
+  description: Model Context Protocol サーバー設計と統合実践
+
+docs-as-code:
+  label: Docs as Code
+  permalink: /docs-as-code
+  description: ドキュメントのコード管理・CI/CD・テクニカルライティング
+
+ai-infra:
+  label: AI Infra
+  permalink: /ai-infra
+  description: セルフホスト型ベクトル検索・ARM VPS・個人 AI エージェント構成

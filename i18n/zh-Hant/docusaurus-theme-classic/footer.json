@@ -1,0 +1,35 @@
+{
+  "link.title.Docs & Case Studies": {
+    "message": "文件與作品"
+  },
+  "link.title.Notes & Resume": {
+    "message": "文章與履歷"
+  },
+  "link.title.Connect": {
+    "message": "聯絡與社群"
+  },
+  "link.item.label.Architecture Overview": {
+    "message": "系統架構總覽"
+  },
+  "link.item.label.ARM VPS Multimodal KB": {
+    "message": "VPS 多模態知識庫實戰"
+  },
+  "link.item.label.MCP Streamable HTTP Spec": {
+    "message": "MCP Streamable HTTP 設計規格"
+  },
+  "link.item.label.Tech Notes": {
+    "message": "技術筆記"
+  },
+  "link.item.label.Resume & Consulting": {
+    "message": "履歷與接案服務"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn"
+  },
+  "link.item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "copyright": {
+    "message": "Copyright © 2026 BnosK Studio. Built with Docusaurus & Docs as Code."
+  }
+}

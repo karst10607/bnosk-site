@@ -1,0 +1,14 @@
+mcp:
+  label: MCP
+  permalink: /mcp
+  description: Model Context Protocol 伺服器設計與整合實務
+
+docs-as-code:
+  label: Docs as Code
+  permalink: /docs-as-code
+  description: 文件即程式碼、CI/CD 與技術寫作工作流
+
+ai-infra:
+  label: AI Infra
+  permalink: /ai-infra
+  description: 自架向量檢索、ARM VPS 與個人 AI 代理架構

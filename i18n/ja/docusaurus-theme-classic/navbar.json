@@ -1,0 +1,20 @@
+{
+  "title": {
+    "message": "BnosK"
+  },
+  "item.label.Architecture & Portfolio": {
+    "message": "構成・ポートフォリオ"
+  },
+  "item.label.Tech Notes": {
+    "message": "技術ノート"
+  },
+  "item.label.Resume & Services": {
+    "message": "職務経歴・ご相談"
+  },
+  "item.label.LinkedIn": {
+    "message": "LinkedIn"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  }
+}

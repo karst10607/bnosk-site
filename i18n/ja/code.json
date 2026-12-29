@@ -1,0 +1,65 @@
+{
+  "home.meta.description": {
+    "message": "Howard Wu (BnosK) — テクニカルライター職務経歴、Docs as Code 構成事例、セルフホスト AI ナレッジ基盤"
+  },
+  "home.hero.badge": {
+    "message": "Docs as Code · ポートフォリオ＆技術ノート"
+  },
+  "home.hero.title.line1": {
+    "message": "複雑なシステムを明快なドキュメントへ、"
+  },
+  "home.hero.title.line2": {
+    "message": "日々の業務を再利用可能な構成へ。"
+  },
+  "home.hero.lead": {
+    "message": "Howard Wu によるテクニカルライティング事例、セルフホスト AI ナレッジベース構成、ワークフロー改善ノート、職務経歴とご相談窓口をまとめています。本サイト自体も Docusaurus + Mermaid + GitHub Actions CI で構築しています。"
+  },
+  "home.hero.cta.docs": {
+    "message": "アーキテクチャ・事例を見る"
+  },
+  "home.hero.cta.blog": {
+    "message": "技術ノートを読む"
+  },
+  "home.hero.cta.resume": {
+    "message": "職務経歴・ご相談"
+  },
+  "home.pillars.heading": {
+    "message": "コア領域と専門性"
+  },
+  "home.pillar.docs.title": {
+    "message": "Docs as Code & テクニカルライティング"
+  },
+  "home.pillar.docs.description": {
+    "message": "Git・Markdown/MDX・Mermaid 図解・CI/CD リンク切れ検証を活用し、英語・日本語・繁体字中国語を横断するバージョン管理可能なドキュメント基盤を構築します。"
+  },
+  "home.pillar.ai.title": {
+    "message": "セルフホスト AI & ナレッジ基盤"
+  },
+  "home.pillar.ai.description": {
+    "message": "SQLite-vec、CJK 2-gram FTS5、MCP Server、24時間 Telegram Gateway を組み合わせ、低コストかつ高プライバシーなマルチモーダル検索と AI アシスタントを設計します。"
+  },
+  "home.pillar.workflow.title": {
+    "message": "ワークフロー & プロジェクト基盤"
+  },
+  "home.pillar.workflow.description": {
+    "message": "課題管理（Plane / Jira）、マルチデバイス知識庫（Joplin / Notion）、自動化パイプラインを統合し、ドキュメント・タスク・AI エージェントが継続的に回る仕組みを作ります。"
+  },
+  "home.spotlight.heading": {
+    "message": "ピックアップ実戦事例"
+  },
+  "home.spotlight.title": {
+    "message": "単一 ARM VPS で構築する 24時間マルチモーダル個人知識ベース：SQLite-vec + Joplin Postgres 直結 + Hermes Agent"
+  },
+  "home.spotlight.body": {
+    "message": "課題整理から本番稼働まで：3072 次元マルチモーダル埋め込みと CJK 2-gram FTS5 で 4,700 件超のノートと約 20,000 枚の画像を索引化し、Postgres 読み取り専用直結で 17 GB のディスク重複を削減、MCP 経由で Telegram へ元画像を直接配信する構成を解説。"
+  },
+  "home.spotlight.cta.vps": {
+    "message": "VPS 構成を読む"
+  },
+  "home.spotlight.cta.mcp": {
+    "message": "Streamable HTTP 仕様"
+  },
+  "home.spotlight.cta.blog": {
+    "message": "技術ノート記事"
+  }
+}

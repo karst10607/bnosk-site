@@ -1,16 +1,16 @@
 ---
 sidebar_position: 1
-title: CI/CD 與 Cloudflare Pages 部署指南
-description: 如何在 GitHub 啟用自動斷鏈檢查並透過 Cloudflare Pages 免費上線與綁定自訂網域
+title: CI/CD & Cloudflare Pages Deployment Guide
+description: Enabling automated broken-link checks on GitHub Actions and deploying free static previews with custom domains on Cloudflare Pages
 ---
 
-# CI/CD 與 Cloudflare Pages 部署指南
+# CI/CD & Cloudflare Pages Deployment Guide
 
-本專案已內建 `.github/workflows/ci.yml`，只需完成以下三步即可跑通完整的 **Docs as Code** 自動化發佈流程。
+This repository ships with `.github/workflows/ci.yml` so you can run a full **Docs as Code** publishing pipeline in three steps.
 
-## 1. 推上 GitHub（自動觸發 CI 品質檢查）
+## 1. Push to GitHub (Automated Quality Gates)
 
-在專案目錄 `/home/koto/bnosk-docs` 執行：
+From your local project directory (`bnosk-site`):
 
 ```bash
 git init
@@ -21,23 +21,23 @@ git remote add origin https://github.com/karst10607/bnosk-site.git
 git push -u origin main
 ```
 
-推上去後，每次 `push` 或開 **Pull Request**，GitHub Actions 都會自動執行：
+On every `push` or **Pull Request**, GitHub Actions automatically runs:
 1. `npm ci`
-2. `npm run typecheck`（TypeScript 型別驗證）
-3. `npm run build`（驗證 Markdown、Mermaid 語法與**零斷鏈檢查** `onBrokenLinks: 'throw'`）
+2. `npm run typecheck` (TypeScript verification)
+3. `npm run build` (Markdown, Mermaid, multi-locale i18n, and **zero broken-link enforcement** via `onBrokenLinks: 'throw'`)
 
-## 2. 綁定 Cloudflare Pages（零維運自動部署）
+## 2. Optional: Connect Cloudflare Pages (PR Preview URLs + Serverless Functions)
 
-1. 登入 Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**。
-2. 選擇你的 `bnosk-docs` 儲存庫，建置參數填寫：
-   - **Framework preset**：`Docusaurus`
-   - **Build command**：`npm run build`
-   - **Build output directory**：`build`
-   - **Environment variable**：`NODE_VERSION` = `22`（或 `24`）
-3. 按下 **Save and Deploy**，約 1 分鐘後即可獲得免費預覽網址（`https://bnosk-docs.pages.dev`）。
-4. **PR 預覽工作流**：之後只要開新分支寫文章並發 Pull Request，Cloudflare Pages 會自動產生專屬預覽網址，讓你先在手機與電腦確認 Mermaid 圖表排版，沒問題再 Merge 上線！
+1. Open Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**.
+2. Select the `bnosk-site` repository and configure:
+   - **Framework preset**: `Docusaurus`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `build`
+   - **Environment variable**: `NODE_VERSION` = `22` (or `24`)
+3. Click **Save and Deploy** to get an automatic global CDN URL (`https://bnosk-site.pages.dev`).
+4. **PR Preview Workflow**: Every Pull Request automatically receives an isolated preview URL so you can review Mermaid rendering and mobile layout before merging to `main`.
 
-## 3. 綁定自訂網域（不影響現有 Blogspot）
+## 3. Bind a Custom Domain (Zero Impact on Existing Sites)
 
-- **過渡期（建議先用子網域）**：在 Cloudflare Pages 的 **Custom domains** 綁定 `docs.bnosk.co`，完全不動原本指向 Blogspot 的 `www.bnosk.co`。
-- **正式切換主站**：日後準備取代 Blogspot 時，只需修改 `docusaurus.config.ts` 的 `url: 'https://www.bnosk.co'`，並將 DNS 紀錄改指向 Cloudflare Pages 即可 5 分鐘無痛切換。
+- **Transition Phase (Subdomain First)**: Bind `docs.bnosk.co` under Cloudflare Pages **Custom domains** without touching any existing `www.bnosk.co` site.
+- **Full Cutover**: When ready to make this your primary site, update `url` and `baseUrl: '/'` in `docusaurus.config.ts` and point DNS to Cloudflare Pages for a 5-minute cutover.
