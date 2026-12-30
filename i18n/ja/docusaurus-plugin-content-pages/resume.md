@@ -21,6 +21,8 @@ description: テクニカルライター・ドキュメント戦略（Mercari / 
 ### Mercari, Inc. — Technical Writer / Knowledge Management
 *2023年8月 – 現在 · 東京（フルリモート）*
 
+- **可観測性・コード駆動の設計書再構築（`pr-to-dd`）**：SLA・重要度が最も高い中核マイクロサービス約 6 件を優先対象とし、**Datadog APM** の本番トラフィック、**Spotify Backstage** のサービス依存関係、および **Git PR / Commit** を突き合わせて最新デプロイ版のデザインドキュメントを再構築し、ドキュメントドリフトを解消。
+- **複数システム間のレガシー設計書統合（`gdoc-to-notion`）**：散在していたレガシー Google Docs・Confluence 設計書約 120 件を構造化・移行する AI Skills と取り込みパイプラインを構築し、単一の検索可能な Notion ナレッジベースへ統合。
 - **AI ガバナンスとトークンコスト最適化**：デザインドキュメントのテンプレート比較、ドキュメント寿命分析、社内テンプレート利用率など定常的なメタデータ集計業務をモジュール化した Skills に分解し、繰り返し分析を Notion AI へオフロードすることで作業工数と API コストを大幅に削減。
 - **ナレッジ基盤のモダナイズ**：AI コードエディタ、Notion ドキュメントライブラリ、GitHub を橋渡しする Chrome 拡張機能およびローカル同期ブリッジを自作し、標準化された Markdown テンプレートを各種 Issue Tracker やナレッジ管理ツール間でシームレスに活用できる環境を構築。
 
@@ -56,7 +58,7 @@ description: テクニカルライター・ドキュメント戦略（Mercari / 
 | :--- | :--- |
 | **ドキュメント / Docs as Code** | RESTful API (OpenAPI / Swagger), Docusaurus, Markdown/MDX, Mermaid, Draw.io, Confluence, Notion, GitHub Actions |
 | **AI・検索システム** | Model Context Protocol (MCP), SQLite-vec, SQLite FTS5 (CJK 2-gram), Gemini API, Notion AI Skills, Hermes Agent |
-| **開発・自動化** | Python, TypeScript / JavaScript, Chrome 拡張機能, Git/GitHub, Docker Compose, Caddy, Ubuntu ARM VPS |
+| **開発・自動化** | Python, TypeScript / JavaScript, Chrome 拡張機能, Git/GitHub, Datadog APM, Spotify Backstage, Docker Compose, Caddy, Ubuntu ARM VPS |
 | **協業・ワークフロー** | Agile / Scrum, Jira, Plane, Joplin Server, チケット駆動ドキュメント運用 |
 
 ---
@@ -92,17 +94,16 @@ description: テクニカルライター・ドキュメント戦略（Mercari / 
 
 ---
 
-## ご相談・対応可能な業務
+## エンジニアリングチームに提供できる価値
 
 - Docs as Code ポータル構築および CI/CD 導入（Docusaurus / Mermaid / リンク切れ自動検知）
-- レガシーマニュアル・ナレッジベース移行（Word / Confluence / Evernote → Markdown / Notion / Plane）
-- RESTful API ドキュメント標準化とアーキテクチャ図解
+- レガシーマニュアル・ナレッジベース移行（Word / Confluence / Google Docs / Evernote → Markdown / Notion / Plane）
+- RESTful API ドキュメント標準化、可観測性ベースのデザインドキュメント再構築、アーキテクチャ図解
 - 軽量セルフホスト AI 検索基盤およびカスタム MCP ツール統合
 
 ---
 
 ## お問い合わせ
 
-- **LinkedIn**：[linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/) *（現在もっとも迅速にご返信できます）*
+- **LinkedIn**：[linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/) *（もっとも迅速にご返信できます）*
 - **GitHub**：[github.com/karst10607](https://github.com/karst10607)
-- **メール／お問い合わせフォーム**：専用エイリアスおよびサイト内フォームを準備中です。当面は LinkedIn メッセージよりご連絡ください。

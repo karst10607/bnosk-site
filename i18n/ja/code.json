@@ -12,7 +12,7 @@
     "message": "日々の業務を再利用可能な構成へ。"
   },
   "home.hero.lead": {
-    "message": "Howard Wu によるテクニカルライティング事例、セルフホスト AI ナレッジベース構成、ワークフロー改善ノート、職務経歴とご相談窓口をまとめています。本サイト自体も Docusaurus + Mermaid + GitHub Actions CI で構築しています。"
+    "message": "Howard Wu によるテクニカルライティング事例、セルフホスト AI ナレッジベース構成、ワークフロー改善ノート、職務経歴をまとめています。本サイト自体も Docusaurus + Mermaid + GitHub Actions CI で構築しています。"
   },
   "home.hero.cta.docs": {
     "message": "アーキテクチャ・事例を見る"
@@ -21,7 +21,7 @@
     "message": "技術ノートを読む"
   },
   "home.hero.cta.resume": {
-    "message": "職務経歴・ご相談"
+    "message": "職務経歴"
   },
   "home.pillars.heading": {
     "message": "コア領域と専門性"

@@ -1,6 +1,6 @@
 {
   "home.meta.description": {
-    "message": "Howard Wu (BnosK) — 個人履歷、接案作品集與 Docs as Code 技術文件站"
+    "message": "Howard Wu (BnosK) — 個人履歷、技術作品集與 Docs as Code 技術文件站"
   },
   "home.hero.badge": {
     "message": "Docs as Code · 作品集與技術筆記"
@@ -12,7 +12,7 @@
     "message": "把日常工作流建成可複用架構。"
   },
   "home.hero.lead": {
-    "message": "這裡整理了 Howard Wu 的技術文件實戰、自架 AI 知識庫架構案例、專案管理流程改造，以及個人履歷與接案合作資訊。本站本身即以 Docusaurus + Mermaid + GitHub Actions CI 打造。"
+    "message": "這裡整理了 Howard Wu 的技術文件實戰、自架 AI 知識庫架構案例、專案管理流程改造與個人履歷。本站本身即以 Docusaurus + Mermaid + GitHub Actions CI 打造。"
   },
   "home.hero.cta.docs": {
     "message": "瀏覽架構與作品集"
@@ -21,7 +21,7 @@
     "message": "閱讀技術筆記"
   },
   "home.hero.cta.resume": {
-    "message": "履歷與合作方式"
+    "message": "個人履歷"
   },
   "home.pillars.heading": {
     "message": "核心能力與專長領域"

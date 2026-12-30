@@ -89,7 +89,7 @@ export default function Home(): ReactNode {
           </Heading>
           <p className={styles.heroLead}>
             <Translate id="home.hero.lead">
-              Technical writing case studies, self-hosted AI knowledge base architectures, workflow modernization notes, and consulting services by Howard Wu. Built with Docusaurus, Mermaid, and GitHub Actions CI.
+              Technical writing case studies, self-hosted AI knowledge base architectures, workflow modernization notes, and background by Howard Wu. Built with Docusaurus, Mermaid, and GitHub Actions CI.
             </Translate>
           </p>
           <div className={styles.ctaGroup}>
@@ -102,7 +102,7 @@ export default function Home(): ReactNode {
               <Translate id="home.hero.cta.blog">Read Tech Notes</Translate>
             </Link>
             <Link className="button button--outline button--primary button--lg" to="/resume">
-              <Translate id="home.hero.cta.resume">Resume & Consulting</Translate>
+              <Translate id="home.hero.cta.resume">Resume</Translate>
             </Link>
           </div>
         </div>

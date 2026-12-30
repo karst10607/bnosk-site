@@ -99,7 +99,7 @@ const config: Config = {
           label: 'Architecture & Portfolio',
         },
         {to: '/blog', label: 'Tech Notes', position: 'left'},
-        {to: '/resume', label: 'Resume & Services', position: 'left'},
+        {to: '/resume', label: 'Resume', position: 'left'},
         {
           type: 'localeDropdown',
           position: 'right',
@@ -137,7 +137,7 @@ const config: Config = {
           title: 'Notes & Resume',
           items: [
             {label: 'Tech Notes', to: '/blog'},
-            {label: 'Resume & Consulting', to: '/resume'},
+            {label: 'Resume', to: '/resume'},
           ],
         },
         {

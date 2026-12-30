@@ -1,5 +1,5 @@
 ---
-title: Howard Wu — 履歷與接案服務
+title: Howard Wu — 個人履歷
 description: Technical Writer & Documentation Strategist（Mercari / Funpodium / Capgemini / Genie Networks）— Docs as Code、API 文件、知識遷移與自架 AI 工作流
 ---
 
@@ -21,6 +21,8 @@ description: Technical Writer & Documentation Strategist（Mercari / Funpodium /
 ### Mercari, Inc. — Technical Writer / Knowledge Management
 *Aug 2023 – Present · Tokyo, Japan（Remote）*
 
+- **可觀測性與程式碼雙向重建設計文件（`pr-to-dd`）**：採風險與服務等級（SLA）優先策略，針對約 6 個最高等級核心生產微服務，結合 **Datadog APM** 線上活流量、**Spotify Backstage** 服務相依性與 **Git PR/Commit** 反向重建最新部署設計文件，消除核心服務的文件漂移（Documentation Drift）。
+- **跨系統遺留設計文件統一入庫（`gdoc-to-notion`）**：設計 AI Skills 與自動化遷移管線，將散落於過時 Google Docs 與 Confluence 的約 120 份設計文件批次轉換並結構化整合進單一可檢索的 Notion 知識庫。
 - **AI 文件治理與 Token 成本優化**：針對定期產出的文件治理報表（設計文件模板基線比對、文件生命週期追蹤、內部模板採用率等高耗時／高 Token 盤點作業），拆解並重構為模組化 Skills，成功將重複性分析工作分流至 Notion AI，大幅降低人工與 Token 成本。
 - **知識基礎設施現代化**：自主開發工具鏈（Chrome Extension 與本地同步橋接器），串接 AI 編輯器、Notion 文件庫與 GitHub，讓標準化 Markdown 模板可跨 Issue Tracker 與各類知識管理系統無縫流轉。
 
@@ -56,7 +58,7 @@ description: Technical Writer & Documentation Strategist（Mercari / Funpodium /
 | :--- | :--- |
 | **Documentation & Docs as Code** | RESTful API (OpenAPI / Swagger), Docusaurus, Markdown/MDX, Mermaid, Draw.io, Confluence, Notion, GitHub Actions |
 | **AI & Retrieval Systems** | Model Context Protocol (MCP), SQLite-vec, SQLite FTS5 (CJK 2-gram), Gemini API, Notion AI Skills, Hermes Agent |
-| **Engineering & Automation** | Python, TypeScript / JavaScript, Chrome Extension, Git/GitHub, Docker Compose, Caddy, Ubuntu ARM VPS |
+| **Engineering & Automation** | Python, TypeScript / JavaScript, Chrome Extension, Git/GitHub, Datadog APM, Spotify Backstage, Docker Compose, Caddy, Ubuntu ARM VPS |
 | **Collaboration & Workflow** | Agile / Scrum, Jira, Plane, Joplin Server, Async Ticket-based Documentation |
 
 ---
@@ -92,17 +94,16 @@ description: Technical Writer & Documentation Strategist（Mercari / Funpodium /
 
 ---
 
-## 可接案與合作項目
+## 核心專長與團隊價值
 
 - 技術文件站建置與 Docs as Code 流程導入（Docusaurus / Mermaid / CI 斷鏈檢查）
-- 企業知識庫與傳統文件現代化遷移（Word / Confluence / Evernote → Markdown / Notion / Plane）
-- API 文件規範設計與架構視覺化
+- 企業知識庫與傳統文件現代化遷移（Word / Confluence / Google Docs / Evernote → Markdown / Notion / Plane）
+- API 文件規範設計、可觀測性驅動的設計文件重建與架構視覺化
 - 輕量自架 AI 知識檢索與 MCP 工具客製化整合
 
 ---
 
 ## 聯絡方式
 
-- **LinkedIn**：[linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/)（現階段最推薦，歡迎直接傳訊）
+- **LinkedIn**：[linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/)（最推薦，歡迎直接傳訊）
 - **GitHub**：[github.com/karst10607](https://github.com/karst10607)
-- **Email / 聯絡表單**：專屬對外聯絡信箱別名與站內聯絡表單建置中，請先透過 LinkedIn 聯繫。

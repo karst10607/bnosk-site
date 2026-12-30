@@ -1,5 +1,5 @@
 ---
-title: Howard Wu — Resume & Consulting Services
+title: Howard Wu — Resume
 description: Technical Writer & Documentation Strategist (Mercari / Funpodium / Capgemini / Genie Networks) — Docs as Code, API Documentation, Knowledge Migration, and Self-Hosted AI Workflows
 ---
 
@@ -21,6 +21,8 @@ Nearly a decade of cross-border technical writing and knowledge management exper
 ### Mercari, Inc. — Technical Writer / Knowledge Management
 *Aug 2023 – Present · Tokyo, Japan (Remote)*
 
+- **Telemetry- & Code-Driven Doc Reconstruction (`pr-to-dd`)**: Built a bidirectional reconstruction workflow prioritizing the ~6 highest-SLA production microservices—cross-checking live traffic in **Datadog APM**, service dependencies in **Spotify Backstage**, and recent **Git PRs/Commits** to rebuild up-to-date deployed design docs and eliminate documentation drift.
+- **Cross-System Knowledge Consolidation (`gdoc-to-notion`)**: Engineered AI Skills and migration pipelines to convert and structure ~120 fragmented legacy Google Docs and Confluence design documents into a single searchable Notion knowledge base.
 - **AI Governance & Token Cost Optimization**: Decomposed recurring metadata reporting tasks (design-doc template baseline comparisons, document lifespan tracking, and in-house template adoption metrics) into modular reusable Skills, shifting repetitive high-token analysis to Notion AI to substantially cut manual effort and API cost.
 - **Knowledge Infrastructure Modernization**: Built custom developer tooling (Chrome Extension and local sync bridge) connecting AI code editors, Notion document libraries, and GitHub so standardized Markdown templates move seamlessly across issue trackers and KM platforms.
 
@@ -56,7 +58,7 @@ Nearly a decade of cross-border technical writing and knowledge management exper
 | :--- | :--- |
 | **Documentation & Docs as Code** | RESTful API (OpenAPI / Swagger), Docusaurus, Markdown/MDX, Mermaid, Draw.io, Confluence, Notion, GitHub Actions |
 | **AI & Retrieval Systems** | Model Context Protocol (MCP), SQLite-vec, SQLite FTS5 (CJK 2-gram), Gemini API, Notion AI Skills, Hermes Agent |
-| **Engineering & Automation** | Python, TypeScript / JavaScript, Chrome Extensions, Git/GitHub, Docker Compose, Caddy, Ubuntu ARM VPS |
+| **Engineering & Automation** | Python, TypeScript / JavaScript, Chrome Extensions, Git/GitHub, Datadog APM, Spotify Backstage, Docker Compose, Caddy, Ubuntu ARM VPS |
 | **Collaboration & Workflow** | Agile / Scrum, Jira, Plane, Joplin Server, Async Ticket-based Documentation |
 
 ---
@@ -92,11 +94,11 @@ Nearly a decade of cross-border technical writing and knowledge management exper
 
 ---
 
-## Consulting & Collaboration
+## How I Help Engineering Teams
 
 - Docs as Code portal architecture & CI/CD setup (Docusaurus / Mermaid / broken-link checks)
-- Legacy knowledge base & manual modernization (Word / Confluence / Evernote → Markdown / Notion / Plane)
-- RESTful API documentation standards & technical diagramming
+- Legacy knowledge base & manual modernization (Word / Confluence / Google Docs / Evernote → Markdown / Notion / Plane)
+- RESTful API documentation standards, observability-backed design docs, and technical diagramming
 - Lightweight self-hosted AI retrieval & custom MCP tool integration
 
 ---
@@ -105,4 +107,3 @@ Nearly a decade of cross-border technical writing and knowledge management exper
 
 - **LinkedIn**: [linkedin.com/in/h-wu-tw](https://www.linkedin.com/in/h-wu-tw/) *(Preferred — feel free to message directly)*
 - **GitHub**: [github.com/karst10607](https://github.com/karst10607)
-- **Email / Contact Form**: Dedicated alias email and site contact form coming soon — please reach out via LinkedIn in the meantime.
