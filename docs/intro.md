@@ -5,7 +5,7 @@ title: Architecture & Portfolio Overview
 
 # Architecture & Portfolio Overview
 
-Welcome to **BnosK Docs** — a technical documentation hub and architecture case-study library maintained with a **Docs as Code** workflow.
+Welcome to **Howard Wu's Docs & Portfolio** — a technical documentation hub and architecture case-study library maintained with a **Docs as Code** workflow.
 
 ## How This Site Works (Docs as Code Pipeline)
 

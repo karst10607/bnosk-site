@@ -68,7 +68,7 @@ export default function Home(): ReactNode {
       description={translate({
         id: 'home.meta.description',
         message:
-          'Howard Wu (BnosK) — Technical Writer portfolio, Docs as Code architecture, and self-hosted AI knowledge systems',
+          'Howard Wu — Technical Writer portfolio, Docs as Code architecture, and self-hosted AI knowledge systems',
       })}
     >
       <header className={styles.heroSection}>

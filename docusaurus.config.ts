@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  title: 'BnosK Studio & Docs',
+  title: 'Howard Wu · Technical Writing & Docs',
   tagline: 'Docs as Code · Technical Writing · Self-Hosted AI & Knowledge Systems',
   favicon: 'img/favicon.ico',
 
@@ -90,7 +90,7 @@ const config: Config = {
       theme: {light: 'neutral', dark: 'dark'},
     },
     navbar: {
-      title: 'BnosK',
+      title: 'Howard Wu',
       items: [
         {
           type: 'docSidebar',
@@ -148,7 +148,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} BnosK Studio. Built with Docusaurus & Docs as Code.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Howard Wu. Built with Docusaurus & Docs as Code.`,
     },
     prism: {
       theme: prismThemes.github,
