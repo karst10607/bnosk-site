@@ -70,6 +70,8 @@ description: テクニカルライター・ドキュメント戦略（Mercari / 
    - 単一 ARM VPS 上で 3072 次元マルチモーダル検索（4,700+ ノート、約 20,000 枚の画像・PDF）を構築。Postgres 読み取り専用直結によりディスク 17 GB を節約し、Telegram AI アシスタントを統合。
 2. **[MCP Streamable HTTP 分離設計仕様](/docs/case-studies/mcp-streamable-http-design)** ／ **[トランスポート実戦ノート](/blog/mcp-stdio-vs-streamable-http)**
    - 常駐エージェント Gateway と MCP Server を分離し、systemd・Bearer Token 認証・ダウンタイム最小化のホットリロードを実現。
+3. **[AI エージェントガバナンス事例（ISO/IEC 42001・ISO 27001・NIST AI RMF）](/docs/case-studies/ai-governance-iso42001-control-matrix)**
+   - 実装済み AI／MCP 統制を国際標準へ対応付けた GRC-as-Code リファレンス。AI システム台帳、信頼境界モデル、AIIA リスク登録簿を収録。
 
 ### オープンソースツール・公開リポジトリ（GitHub）
 - **[honoka-publish](https://github.com/karst10607/honoka-publish)**（JavaScript）— ローカル Markdown の Notion 公開・同期ツール（MCP Server および URL 収集パイプライン内蔵）。

@@ -70,6 +70,8 @@ description: Technical Writer & Documentation Strategist（Mercari / Funpodium /
    - 以單台免費層級 ARM VPS 建置 3072 維多模態向量檢索（4,700+ 筆記、~20,000 張圖片與 PDF），透過 Postgres 唯讀直連省下 17 GB 磁碟並整合 Telegram AI 助理。
 2. **[MCP Streamable HTTP 解耦設計規格](/docs/case-studies/mcp-streamable-http-design)** ／ **[傳輸架構實戰筆記](/blog/mcp-stdio-vs-streamable-http)**
    - 將常駐 Agent Gateway 與本機／遠端 MCP Server 解耦，搭配 systemd、Bearer Token 與熱更新架構。
+3. **[AI Agent 治理實戰：ISO/IEC 42001 / ISO 27001 / NIST AI RMF 控制矩陣](/docs/case-studies/ai-governance-iso42001-control-matrix)**
+   - 以 GRC-as-Code 方式將自架 AI / MCP 技術護欄對映至國際治理框架，附完整 AI 系統盤點清冊、信任邊界圖與 AIIA 風險登記簿。
 
 ### 開源工具與代表專案（GitHub）
 - **[honoka-publish](https://github.com/karst10607/honoka-publish)**（JavaScript）— 本地 Markdown 發布與同步至 Notion，內建 MCP Server 與自動化 URL 擷取管線。

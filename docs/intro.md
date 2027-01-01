@@ -26,6 +26,8 @@ flowchart LR
   - End-to-end engineering walkthrough covering architecture trade-offs, read-only Postgres direct access saving 17 GB of disk space, CJK 2-gram FTS5 tokenization, 50x batch embeddings, Telegram least-privilege hardening, and native photo delivery.
 - **[Design Spec: MCP Streamable HTTP Decoupling & Encrypted Remote Access](/docs/case-studies/mcp-streamable-http-design)**
   - Covers the `stdio` → `Streamable HTTP` migration architecture, constant-time Bearer Token verification sequence, Tailscale vs. Caddy HTTPS topologies, and production `systemd` templates.
+- **[GRC Case Study: AI Agent Governance (ISO/IEC 42001, ISO 27001 & NIST AI RMF)](/docs/case-studies/ai-governance-iso42001-control-matrix)**
+  - GRC-as-Code reference mapping 8 implemented technical controls to international AI & security standards, complete with an AI System Inventory, Mermaid trust-boundary diagram, and AI System Impact Assessment (AIIA).
 - **[Deployment Guide: GitHub Actions CI & Cloudflare Pages](/docs/guides/deploy-cloudflare-ci)**
   - Practical checklist for pushing to GitHub, enforcing zero broken links, and switching to a custom domain.
 - **[Tech Notes: MCP Transport Architecture — stdio vs. Streamable HTTP](/blog/mcp-stdio-vs-streamable-http)**

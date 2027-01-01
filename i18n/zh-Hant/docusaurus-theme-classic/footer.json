@@ -17,6 +17,9 @@
   "link.item.label.MCP Streamable HTTP Spec": {
     "message": "MCP Streamable HTTP 設計規格"
   },
+  "link.item.label.AI Governance (ISO 42001)": {
+    "message": "AI 治理與 ISO 42001 案例"
+  },
   "link.item.label.Tech Notes": {
     "message": "技術筆記"
   },

@@ -131,6 +131,10 @@ const config: Config = {
               label: 'MCP Streamable HTTP Spec',
               to: '/docs/case-studies/mcp-streamable-http-design',
             },
+            {
+              label: 'AI Governance (ISO 42001)',
+              to: '/docs/case-studies/ai-governance-iso42001-control-matrix',
+            },
           ],
         },
         {

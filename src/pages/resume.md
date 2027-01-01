@@ -70,6 +70,8 @@ Nearly a decade of cross-border technical writing and knowledge management exper
    - Built a 3072-dim multimodal vector index (4,700+ notes, ~20,000 images & PDFs) on a single ARM VPS, saving 17 GB of disk space via read-only Postgres direct access and integrating a 24/7 Telegram AI assistant.
 2. **[MCP Streamable HTTP Decoupling Spec](/docs/case-studies/mcp-streamable-http-design)** & **[Transport Architecture Notes](/blog/mcp-stdio-vs-streamable-http)**
    - Decoupled an always-on agent gateway from local/remote MCP servers with systemd, Bearer Token authentication, and zero-downtime hot restarts.
+3. **[AI Agent Governance: ISO/IEC 42001, ISO 27001 & NIST AI RMF Case Study](/docs/case-studies/ai-governance-iso42001-control-matrix)**
+   - GRC-as-Code reference architecture mapping implemented AI/MCP security controls to international governance frameworks with an AI System Inventory, threat boundaries, and AIIA Risk Register.
 
 ### Open-Source Tools & Public Repositories (GitHub)
 - **[honoka-publish](https://github.com/karst10607/honoka-publish)** (JavaScript) — Publish and sync local Markdown files to Notion with a built-in MCP server and URL ingestion pipeline.
